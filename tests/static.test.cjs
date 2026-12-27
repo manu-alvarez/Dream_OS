@@ -21,5 +21,5 @@ test('service worker precache references existing local resources', () => {
   assert.ok(match, 'missing shell list');
   const shell = JSON.parse(match[1]);
   assert.ok(shell.includes('./offline.html'));
-  for (const file of shell) assert.ok(fs.existsSync(path.join(root,file)), file);
+  for (const file of shell) assert.ok(fs.existsSync(path.join(root,file.split("?")[0])), file);
 });

@@ -1,6 +1,6 @@
-# Dream_OS · Laboratorio onírico
+# Dream_OS · Atrapa la noche
 
-Nueva consulta contextual en [GitHub Pages](https://manuelalvarez.dev/Dream_OS/). Experiencia pública local-first: relato, preguntas, lecturas simbólicas, búsquedas reales de referencias en Wikimedia y Crossref (solo términos del catálogo), IA compatible opcional con consentimiento y cuaderno IndexedDB histórico. No se diagnostica ni se predice.
+Consulta de una sola pantalla: identidad lunar original, relato, contexto opcional e interpretación en [GitHub Pages](https://manuelalvarez.dev/Dream_OS/). Experiencia pública local-first: relato, preguntas, lecturas simbólicas, búsquedas reales de referencias en Wikimedia y Crossref (solo términos del catálogo), IA compatible opcional con consentimiento (Cloudflare Workers AI, configurada por defecto) y cuaderno IndexedDB histórico. No se diagnostica ni se predice.
 
 # Dream_OS — Laboratorio personal de exploración onírica
 
