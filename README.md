@@ -46,3 +46,7 @@ Local-first, sin backend ni IA remota obligatoria. Exportación e importación J
 ### IA personal de DeepSeek (4.0.3)
 
 Opcional para el propietario: vincula el navegador en [IA personal](https://manuelalvarez.dev/MSB/apps/personal-ai/), elige DeepSeek V4.1 Flash 1214 en Entrelíneas y marca el consentimiento de IA. La sesión se verifica sin inferencia y nunca contiene la clave del proveedor. El relato solo se envía al modelo elegido con consentimiento. Si la IA personal falla, se conserva la lectura local y no se cambia a otra nube. La ruta habitual pública y las funciones locales siguen disponibles. No se publica ninguna credencial.
+
+### Eclipse eléctrico (4.0.4)
+
+Paleta nocturna compartida: índigo profundo, violeta y orquídea de alto neón, aguamarina para acciones y focos, oro lunar para símbolos y mensajes. Controles, efectos originales, lectura, música y Noctario se conservan; el tema claro del cuaderno no cambia.

@@ -6,8 +6,8 @@
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
-  "background_color": "#08051a",
-  "theme_color": "#08051a",
+  "background_color": "#090c23",
+  "theme_color": "#090c23",
   "lang": "es",
   "categories": [
     "lifestyle",
