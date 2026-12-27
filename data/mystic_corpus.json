@@ -1,0 +1,751 @@
+{
+  "version": "1.0.0",
+  "language": "es",
+  "sources": [
+    {
+      "id": "egypt",
+      "title": "El Libro de los Sueños (papiro Chester Beatty III)",
+      "tradition": "Egipto antiguo",
+      "kind": "Objeto histórico",
+      "url": "https://artsandculture.google.com/asset/the-dream-book/MwFiHsBS2T_Qug",
+      "locator": "British Museum, EA10683,3",
+      "summary": "El papiro conserva un repertorio de escenas soñadas y su clasificación ritual como favorables o desfavorables. Es testimonio de una tradición antigua, no un código válido para todos los sueños.",
+      "terms": [
+        "sueños",
+        "Egipto",
+        "oniromancia"
+      ],
+      "checked": "2026-12-27"
+    },
+    {
+      "id": "homer",
+      "title": "Homero, Odisea XIX",
+      "tradition": "Grecia antigua",
+      "kind": "Texto clásico",
+      "url": "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0012.tlg002.cowper-eng2%3A19.544/",
+      "locator": "XIX, 544–569, edición Cowper/Southey, siglo XIX",
+      "summary": "Penélope relata un sueño y contrasta dos puertas simbólicas, una de cuerno y otra de marfil; distingue la esperanza del carácter incierto de algunas visiones.",
+      "terms": [
+        "puerta",
+        "sueños",
+        "Penélope"
+      ],
+      "checked": "2026-12-27"
+    },
+    {
+      "id": "ovid",
+      "title": "Ovidio, Metamorfosis XI",
+      "tradition": "Roma antigua",
+      "kind": "Texto clásico",
+      "url": "https://www.theoi.com/Text/OvidMetamorphoses11.html",
+      "locator": "XI, relato de Ceix y Alcíone, episodio de Morfeo",
+      "summary": "En el relato mítico, Morfeo adopta la apariencia de Ceix para presentarse en el sueño de Alcíone. El motivo enlaza duelo, semejanza, mar y transformación. No permite inferir un contacto real con difuntos.",
+      "terms": [
+        "Morfeo",
+        "mar",
+        "apariciones",
+        "mitología"
+      ],
+      "checked": "2026-12-27"
+    },
+    {
+      "id": "artemidorus",
+      "title": "Artemidoro de Daldis, Oneirocritica",
+      "tradition": "Oniromancia grecorromana",
+      "kind": "Texto clásico, traducción y comentario",
+      "url": "https://www.attalus.org/translate/artemidorus.html",
+      "locator": "Libro I, 1–2",
+      "summary": "Artemidoro distingue sueños y visiones y considera las circunstancias del soñador para interpretar imágenes; una escena no tiene necesariamente el mismo sentido para todos.",
+      "terms": [
+        "Artemidoro",
+        "sueños",
+        "oniromancia"
+      ],
+      "checked": "2026-12-27"
+    },
+    {
+      "id": "met",
+      "title": "Medicina e incubación en la antigüedad clásica",
+      "tradition": "Culto de Asclepio",
+      "kind": "Historia de una práctica religiosa",
+      "url": "https://www.metmuseum.org/essays/medicine-in-classical-antiquity",
+      "locator": "Sección sobre Asklepios e incubación",
+      "summary": "Los fieles buscaban en el sueño del santuario una orientación atribuida a Asclepio. Se trata de una práctica religiosa documentada, no de un diagnóstico ni tratamiento actual.",
+      "terms": [
+        "templo",
+        "santuario",
+        "sueños",
+        "Asclepio"
+      ],
+      "checked": "2026-12-27"
+    },
+    {
+      "id": "hermes",
+      "title": "Corpus Hermeticum I · Poimandres",
+      "tradition": "Hermetismo",
+      "kind": "Texto esotérico clásico",
+      "url": "https://gnosis.org/library/grs-mead/TGH-v2/th202.html",
+      "locator": "G.R.S. Mead, Thrice-Greatest Hermes, 1906, I §§1–5, 12–15",
+      "summary": "El relato visionario parte de un estado de recogimiento semejante al sueño y desarrolla una escena de luz, oscuridad, agua e imagen reflejada. Su lenguaje es cosmológico y contemplativo.",
+      "terms": [
+        "hermetismo",
+        "luz",
+        "agua",
+        "espejo"
+      ],
+      "checked": "2026-12-27"
+    },
+    {
+      "id": "hermes13",
+      "title": "Corpus Hermeticum XIII · Sermón secreto",
+      "tradition": "Hermetismo",
+      "kind": "Texto esotérico clásico",
+      "url": "https://gnosis.org/library/grs-mead/TGH-v2/th227.html",
+      "locator": "G.R.S. Mead, 1906, XIII",
+      "summary": "El diálogo describe una transformación de la identidad mediante la comprensión interior; la imagen del renacimiento pertenece a un marco iniciático, no a una predicción biográfica.",
+      "terms": [
+        "hermetismo",
+        "transformación",
+        "renacimiento"
+      ],
+      "checked": "2026-12-27"
+    },
+    {
+      "id": "zohar",
+      "title": "Zohar · Vayeshev 7",
+      "tradition": "Mística judía",
+      "kind": "Texto de tradición",
+      "url": "https://www.sefaria.org/Zohar%2C_Vayeshev.7.82",
+      "locator": "Vayeshev 7:82 y contexto inmediato",
+      "summary": "El pasaje examina visiones, grados de revelación y la mezcla de verdad y error en sueños; la tradición atribuye importancia a la interpretación y aconseja una orientación benévola.",
+      "terms": [
+        "Zohar",
+        "visiones",
+        "sueños",
+        "interpretación"
+      ],
+      "checked": "2026-12-27"
+    },
+    {
+      "id": "joseph",
+      "title": "Yusuf · sura 12",
+      "tradition": "Tradición islámica",
+      "kind": "Texto sagrado",
+      "url": "https://quran.com/en/yusuf/4-101",
+      "locator": "12:4–5, 12:43–49, 12:100",
+      "summary": "El relato de Yusuf presenta imágenes celestes y sueños del gobernante interpretados dentro de historias concretas. El significado narrativo depende de relaciones y contexto, no de un símbolo descontextualizado.",
+      "terms": [
+        "Yusuf",
+        "estrellas",
+        "sol",
+        "luna",
+        "números"
+      ],
+      "checked": "2026-12-27"
+    },
+    {
+      "id": "jacob",
+      "title": "Génesis 28 · sueño de Jacob",
+      "tradition": "Tradición bíblica",
+      "kind": "Texto sagrado",
+      "url": "https://www.sefaria.org/Genesis.28.10-22",
+      "locator": "28:10–22",
+      "summary": "Jacob sueña con una escalera que conecta tierra y cielo durante un viaje; el lugar adquiere significado sagrado al despertar en el relato.",
+      "terms": [
+        "escalera",
+        "cielo",
+        "tierra",
+        "viaje"
+      ],
+      "checked": "2026-12-27"
+    },
+    {
+      "id": "bon",
+      "title": "Ligmincha · Dream Yoga",
+      "tradition": "Bön tibetano",
+      "kind": "Enseñanza de tradición viva",
+      "url": "https://ligmincha.org/practice/",
+      "locator": "Apartado Dream Yoga y Sleep Yoga",
+      "summary": "La práctica onírica de esta tradición vincula atención, reconocimiento de las apariencias y desarrollo espiritual; no se reduce a hallar presagios en cada imagen.",
+      "terms": [
+        "sueño lúcido",
+        "conciencia",
+        "transformación"
+      ],
+      "checked": "2026-12-27"
+    },
+    {
+      "id": "zhuangzi",
+      "title": "Zhuangzi · sueño de la mariposa",
+      "tradition": "Taoísmo",
+      "kind": "Texto filosófico clásico",
+      "url": "https://www.gutenberg.org/files/59709/59709-h/59709-h.htm",
+      "locator": "Capítulo II, traducción Herbert A. Giles, 1889",
+      "summary": "El célebre pasaje de la mariposa utiliza el sueño para cuestionar las fronteras entre identidad, vigilia y transformación.",
+      "terms": [
+        "mariposa",
+        "metamorfosis",
+        "identidad"
+      ],
+      "checked": "2026-12-27"
+    },
+    {
+      "id": "cayce",
+      "title": "Edgar Cayce A.R.E. · Dreams",
+      "tradition": "Esoterismo contemporáneo",
+      "kind": "Perspectiva de escuela espiritual",
+      "url": "https://edgarcayce.org/edgar-cayce/readings/dreams/",
+      "locator": "Sección sobre asociaciones y diario de sueños",
+      "summary": "La institución que conserva las lecturas propone explorar imágenes, el sentido personal y las intenciones espirituales. Sus atribuciones psíquicas son creencias de esa escuela, no hechos comprobados.",
+      "terms": [
+        "sueños",
+        "símbolos",
+        "mensaje interior"
+      ],
+      "checked": "2026-12-27"
+    },
+    {
+      "id": "alchemy",
+      "title": "Alegoría alquímica, R. Custos (1616)",
+      "tradition": "Alquimia europea",
+      "kind": "Grabado histórico catalogado",
+      "url": "https://identity.wellcomecollection.org/works/dawfnrzy",
+      "locator": "Wellcome Collection, grabado de 1616",
+      "summary": "El grabado presenta transformaciones de materia, elementos, una cueva, un puente y procedimientos alquímicos. Su imaginería puede inspirar analogías de transformación, sin confundirlas con interpretaciones históricas de sueños.",
+      "terms": [
+        "alquimia",
+        "cueva",
+        "puente",
+        "metales",
+        "elementos"
+      ],
+      "checked": "2026-12-27"
+    },
+    {
+      "id": "ripley",
+      "title": "La imaginería del pergamino Ripley",
+      "tradition": "Alquimia europea",
+      "kind": "Interpretación museística",
+      "url": "https://wellcomecollection.org/guides/exhibitions/the-cult-of-beauty/captions-and-transcripts",
+      "locator": "Sección sobre el pergamino Ripley",
+      "summary": "La exposición describe alegorías de la transformación de materia mediante criaturas y cambios de color; el dragón y el sapo ocupan lugares en la iconografía alquímica.",
+      "terms": [
+        "dragón",
+        "sapo",
+        "alquimia",
+        "transformación"
+      ],
+      "checked": "2026-12-27"
+    },
+    {
+      "id": "tree",
+      "title": "Árbol simbólico en frasco alquímico",
+      "tradition": "Alquimia europea",
+      "kind": "Manuscrito histórico catalogado",
+      "url": "https://wellcomecollection.org/works/er6rd59r",
+      "locator": "Cinis Cinerum, siglo XVII, imagen M0007054",
+      "summary": "El catálogo identifica un árbol encerrado en un recipiente alquímico: imagen de crecimiento y transformación dentro de un espacio delimitado, útil como inspiración contemporánea.",
+      "terms": [
+        "árbol",
+        "crecimiento",
+        "alquimia"
+      ],
+      "checked": "2026-12-27"
+    },
+    {
+      "id": "jung",
+      "title": "C. G. Jung · psicología analítica",
+      "tradition": "Psicología simbólica",
+      "kind": "Introducción a tradición interpretativa",
+      "url": "https://www.jungpage.org/learn/resources/jung-s-psychology/852-introduction-to-jungs-psychology",
+      "locator": "Introducción a la psicología de Jung",
+      "summary": "El enfoque junguiano explora imágenes y asociaciones como material significativo para la experiencia psíquica; el paralelo mítico amplía la reflexión sin demostrar una causa externa.",
+      "terms": [
+        "arquetipo",
+        "sombra",
+        "sueños"
+      ],
+      "checked": "2026-12-27"
+    },
+    {
+      "id": "domhoff",
+      "title": "Domhoff · continuidad del contenido onírico",
+      "tradition": "Investigación contemporánea",
+      "kind": "Investigación, plano complementario",
+      "url": "https://dreams.ucsc.edu/Articles/fmid8.html",
+      "locator": "Investigación de contenido y preocupaciones de vigilia",
+      "summary": "La investigación de contenido examina relaciones entre relatos de sueños y experiencias o preocupaciones de la vigilia. No establece una respuesta esotérica universal.",
+      "terms": [
+        "sueños",
+        "conexiones",
+        "emoción"
+      ],
+      "checked": "2026-12-27"
+    },
+    {
+      "id": "waite",
+      "title": "A. E. Waite · The Pictorial Key to the Tarot",
+      "tradition": "Tarot esotérico occidental",
+      "kind": "Texto de simbolismo, 1910",
+      "url": "https://sacred-texts.com/book/the-pictorial-key-to-the-tarot/xviii-the-moon",
+      "locator": "Parte II, XVIII, La Luna",
+      "summary": "Waite interpreta el camino de La Luna, la luz reflejada y los animales como imágenes de incertidumbre y temores en un recorrido. Es una lectura de iconografía del tarot del siglo XX, no una carta extraída ni una clave universal de los sueños.",
+      "terms": [
+        "luna",
+        "tarot",
+        "camino",
+        "sombra"
+      ],
+      "checked": "2026-12-27"
+    }
+  ],
+  "cards": [
+    {
+      "id": "crossing",
+      "source": "homer",
+      "title": "Dos posibilidades ante una entrada",
+      "tags": [
+        "transito",
+        "duda",
+        "puerta"
+      ],
+      "meaning": "Una puerta abierta o cerrada cobra fuerza por la decisión que ocurre ante ella: avanzar, esperar, o elegir no cruzar. La antigua imagen de las dos puertas inspira una lectura sobre discernimiento, no sobre cuál visión es verdadera.",
+      "question": "¿Qué había al otro lado y qué sentiste al decidir si cruzabas?"
+    },
+    {
+      "id": "night-voice",
+      "source": "homer",
+      "title": "Voces y discernimiento",
+      "tags": [
+        "voz",
+        "duda",
+        "reencuentro"
+      ],
+      "meaning": "La aparición de una voz que ofrece orientación puede leerse como la tensión entre deseo, temor y aquello que el soñador siente que necesita escuchar. El contexto permite explorar cómo la recibe, sin asignarle una procedencia externa.",
+      "question": "¿La voz te transmitía calma, urgencia o algo que no comprendías?"
+    },
+    {
+      "id": "sea-loss",
+      "source": "ovid",
+      "title": "El amor frente a la distancia",
+      "tags": [
+        "agua",
+        "duelo",
+        "reencuentro"
+      ],
+      "meaning": "Mar, distancia y encuentro con alguien querido pueden componer una historia de separación y afecto. El valor de la imagen no requiere que sea un aviso ni una comunicación efectiva de otra persona.",
+      "question": "¿Qué relación guarda esa persona con lo que sentías antes y después de verla?"
+    },
+    {
+      "id": "morpheus",
+      "source": "ovid",
+      "title": "El rostro que trae una emoción",
+      "tags": [
+        "aparicion",
+        "reencuentro",
+        "voz"
+      ],
+      "meaning": "El relato mítico de Morfeo permite considerar la forma humana como vehículo de una emoción, recuerdo o cualidad. Lo decisivo es el intercambio con esa figura, no determinar su identidad sobrenatural.",
+      "question": "¿Qué cualidad de esa figura quedó contigo al despertar?"
+    },
+    {
+      "id": "change-bird",
+      "source": "ovid",
+      "title": "Llegar a otra forma",
+      "tags": [
+        "metamorfosis",
+        "ave",
+        "agua"
+      ],
+      "meaning": "La metamorfosis de los amantes en el relato de Alcíone aporta una imagen poética de continuidad bajo otra forma. Una lectura actual puede preguntarse qué vínculo permanece cuando cambian las circunstancias.",
+      "question": "¿La transformación se vivía como libertad o pérdida?"
+    },
+    {
+      "id": "ritual-place",
+      "source": "met",
+      "title": "El lugar de encuentro",
+      "tags": [
+        "santuario",
+        "cura",
+        "busqueda"
+      ],
+      "meaning": "Un templo o refugio puede sugerir necesidad de cuidado, silencio o recogimiento. La analogía con la incubación antigua trata de cómo se buscaba orientación, sin aconsejar tratamientos ni atribuir al sueño poderes curativos.",
+      "question": "¿Te sentías protegido o estabas buscando algo en ese lugar?"
+    },
+    {
+      "id": "inner-light",
+      "source": "hermes",
+      "title": "Una luz que se hace visible",
+      "tags": [
+        "luz",
+        "oscuridad",
+        "vision"
+      ],
+      "meaning": "En la cosmología hermética, el tránsito de sombra a claridad sirve como motivo contemplativo. En tu sueño podría ser significativo observar cuándo surge la luz y qué cambia en tu modo de mirar.",
+      "question": "¿La luz llegaba de fuera, de una figura o de ti, y qué iluminaba?"
+    },
+    {
+      "id": "water-mirror",
+      "source": "hermes",
+      "title": "La imagen reflejada",
+      "tags": [
+        "agua",
+        "espejo",
+        "identidad"
+      ],
+      "meaning": "El agua que refleja una figura puede prestarse a una metáfora de reconocimiento: lo que creías separado aparece relacionado. Un reflejo turbio, roto o nítido modifica esa posibilidad.",
+      "question": "¿Reconocías el reflejo; te atraía o te inquietaba?"
+    },
+    {
+      "id": "shadow",
+      "source": "hermes",
+      "title": "Lo velado y lo que emerge",
+      "tags": [
+        "oscuridad",
+        "niebla",
+        "vision"
+      ],
+      "meaning": "Lo informe ante una luz posible es una imagen de exploración, no de amenaza invisible. El sueño invita a distinguir lo que aún no sabes de lo que ya te resulta significativo.",
+      "question": "¿Qué podías distinguir dentro de la oscuridad o niebla?"
+    },
+    {
+      "id": "inner-rebirth",
+      "source": "hermes13",
+      "title": "Transformarse sin dejar de ser",
+      "tags": [
+        "metamorfosis",
+        "muerte",
+        "nacimiento"
+      ],
+      "meaning": "El renacimiento iniciático del texto hermético inspira una pregunta sobre la identidad que cambia. No implica muerte física, obligación ni un acontecimiento futuro.",
+      "question": "¿Qué parecía terminar y qué comenzaba en la escena?"
+    },
+    {
+      "id": "spiritual-knowledge",
+      "source": "hermes13",
+      "title": "Un saber vivido",
+      "tags": [
+        "vision",
+        "santuario",
+        "luz"
+      ],
+      "meaning": "Una revelación onírica puede explorarse como una experiencia íntima de comprensión; vale más identificar qué cambia para el soñador que afirmar una certeza procedente de otra dimensión.",
+      "question": "¿Hubo algún instante en que comprendiste algo sin palabras?"
+    },
+    {
+      "id": "kind-reading",
+      "source": "zohar",
+      "title": "Interpretar con benevolencia",
+      "tags": [
+        "duda",
+        "amenaza",
+        "voz"
+      ],
+      "meaning": "Esta tradición ofrece una razón para tratar con cuidado los relatos ambiguos. Una lectura constructiva no debe negar el miedo ni convertirlo en presagio; puede abrir una posibilidad de protección o comprensión.",
+      "question": "¿Qué interpretación te permitiría sentir más claridad sin negar lo que viviste?"
+    },
+    {
+      "id": "night-messenger",
+      "source": "zohar",
+      "title": "La ambigüedad de las visiones",
+      "tags": [
+        "aparicion",
+        "vision",
+        "luz"
+      ],
+      "meaning": "La mística judía distingue formas de visión y reconoce ambigüedad en la experiencia soñada. Puede inspirar una lectura humilde del mensaje percibido, sin acreditar su origen.",
+      "question": "¿Qué parte sentiste nítida y cuál permanecía enigmática?"
+    },
+    {
+      "id": "celestial-family",
+      "source": "joseph",
+      "title": "Un cielo de relaciones",
+      "tags": [
+        "celeste",
+        "familia",
+        "numeros"
+      ],
+      "meaning": "En la historia de Yusuf, las imágenes celestes están vinculadas a relaciones concretas. No se asigna a un número o astro la misma persona para todos: importa cómo se disponen, qué hacen y cómo se siente el soñador.",
+      "question": "¿Los astros o números aparecían juntos? ¿Te recordaban a alguien o a una fecha?"
+    },
+    {
+      "id": "seasonal",
+      "source": "joseph",
+      "title": "Ciclos y recursos",
+      "tags": [
+        "numeros",
+        "cosecha",
+        "cambio"
+      ],
+      "meaning": "El relato de los ciclos agrícolas de la sura 12 permite explorar narrativamente abundancia y escasez. No se usa un sueño para pronosticar cosechas, salud, dinero o decisiones.",
+      "question": "¿Qué alternaba o se repetía: plenitud, ausencia, espera?"
+    },
+    {
+      "id": "ladder",
+      "source": "jacob",
+      "title": "Entre lo terreno y lo anhelado",
+      "tags": [
+        "ascenso",
+        "celeste",
+        "transito"
+      ],
+      "meaning": "La escalera del sueño de Jacob es una imagen religiosa que liga cielo, suelo y lugar de descanso. Como analogía puede invitar a relacionar aspiración y realidad presente, sin imponer ninguna fe.",
+      "question": "¿Subías, bajabas u observabas la escalera desde un lugar seguro?"
+    },
+    {
+      "id": "place",
+      "source": "jacob",
+      "title": "Un sitio que cambia de sentido",
+      "tags": [
+        "santuario",
+        "viaje",
+        "hogar"
+      ],
+      "meaning": "El lugar de descanso adquiere otro significado al despertar en la historia de Jacob. Un paisaje familiar o extraño puede ser vivido de forma nueva: lo que importa es qué transforma tu relación con él.",
+      "question": "¿Ese lugar parecía familiar, sagrado, lejano o desconocido?"
+    },
+    {
+      "id": "lucid",
+      "source": "bon",
+      "title": "Reconocer lo que se está soñando",
+      "tags": [
+        "lucidez",
+        "vision",
+        "duda"
+      ],
+      "meaning": "La tradición Bön de yoga del sueño trabaja la atención ante las apariencias. En una consulta, la lucidez puede abrir preguntas sobre la libertad, el miedo y la posibilidad de observar sin reaccionar.",
+      "question": "¿Sabías que estabas soñando? ¿Qué cambió cuando lo descubriste?"
+    },
+    {
+      "id": "fear-to-care",
+      "source": "bon",
+      "title": "Relación con una imagen intensa",
+      "tags": [
+        "amenaza",
+        "oscuridad",
+        "metamorfosis"
+      ],
+      "meaning": "La dimensión contemplativa de esta tradición inspira una relación más consciente con las imágenes, sin exigir revivir escenas que causen malestar. Una lectura puede explorar qué seguridad, distancia o apoyo se necesita.",
+      "question": "¿Qué habría hecho que esa escena se sintiera más segura?"
+    },
+    {
+      "id": "butterfly",
+      "source": "zhuangzi",
+      "title": "Identidad en metamorfosis",
+      "tags": [
+        "metamorfosis",
+        "mariposa",
+        "identidad"
+      ],
+      "meaning": "La mariposa de Zhuangzi no funciona como un signo fijo; la narración cuestiona quién somos al cambiar la perspectiva. En un sueño, observar el antes y el después aporta más que nombrar el animal.",
+      "question": "¿Seguías siendo tú durante el cambio, o vivías otra forma de ser?"
+    },
+    {
+      "id": "freedom",
+      "source": "zhuangzi",
+      "title": "Moverse de otra manera",
+      "tags": [
+        "ave",
+        "vuelo",
+        "mariposa"
+      ],
+      "meaning": "La libertad de movimiento puede servir de imagen poética de otra forma de percibirse. Si volar era angustioso en vez de ligero, la lectura debería cambiar.",
+      "question": "¿Volabas por elección, estabas escapando o simplemente flotabas?"
+    },
+    {
+      "id": "personal-code",
+      "source": "cayce",
+      "title": "El lenguaje particular",
+      "tags": [
+        "identidad",
+        "busqueda",
+        "reencuentro",
+        "familia"
+      ],
+      "meaning": "Las asociaciones personales que propone esta escuela son especialmente útiles para símbolos familiares. El mensaje de reflexión se construye con tus recuerdos, no con equivalencias universales.",
+      "question": "¿Qué significado tenía esa imagen para ti antes del sueño?"
+    },
+    {
+      "id": "daily-reflection",
+      "source": "cayce",
+      "title": "Una orientación para la vida",
+      "tags": [
+        "busqueda",
+        "cambio",
+        "transito"
+      ],
+      "meaning": "La lectura espiritual puede traducirse en una pregunta sobre la vida y los valores del soñador. No necesita afirmarse que una entidad haya enviado instrucciones.",
+      "question": "¿Qué situación de tu vida actual te recuerda la trama del sueño?"
+    },
+    {
+      "id": "alchemy-cave",
+      "source": "alchemy",
+      "title": "Descenso hacia lo que se transforma",
+      "tags": [
+        "descenso",
+        "oscuridad",
+        "cueva"
+      ],
+      "meaning": "La cueva y la extracción de materia en la alegoría alquímica inspiran la imagen de adentrarse en algo no elaborado para descubrir nuevos recursos. El temor y la curiosidad dan sentidos diferentes al descenso.",
+      "question": "¿Entraste por decisión propia o buscabas salir de la cueva?"
+    },
+    {
+      "id": "alchemy-fire",
+      "source": "alchemy",
+      "title": "El fuego como cambio de estado",
+      "tags": [
+        "fuego",
+        "metamorfosis",
+        "cambio"
+      ],
+      "meaning": "La iconografía alquímica de transformación de la materia permite leer el fuego como cambio, energía, destrucción o renovación según la escena. La analogía no convierte el incendio soñado en una advertencia.",
+      "question": "¿El fuego consumía, daba calor, iluminaba o te ponía en peligro?"
+    },
+    {
+      "id": "bridge",
+      "source": "alchemy",
+      "title": "Trasladar algo de una orilla a otra",
+      "tags": [
+        "puente",
+        "transito",
+        "descenso"
+      ],
+      "meaning": "El puente en el grabado sirve para una analogía contemporánea sobre el traslado de algo valioso, no una regla histórica de oniromancia. Observa qué llevabas y hacia dónde.",
+      "question": "¿Qué había entre ambas orillas y qué dejabas atrás?"
+    },
+    {
+      "id": "dragon",
+      "source": "ripley",
+      "title": "La criatura que guarda el cambio",
+      "tags": [
+        "serpiente",
+        "dragon",
+        "metamorfosis"
+      ],
+      "meaning": "La imaginería alquímica de criaturas y materia cambiante permite una lectura de transformación. Una serpiente o dragón que protege, agrede o muda no expresaría lo mismo.",
+      "question": "¿La criatura atacaba, custodiaba algo o permanecía tranquila?"
+    },
+    {
+      "id": "colors",
+      "source": "ripley",
+      "title": "Un cambio de color cambia el relato",
+      "tags": [
+        "color",
+        "luz",
+        "metamorfosis"
+      ],
+      "meaning": "Los cambios cromáticos en la iconografía alquímica acompañan transformaciones. No se aplican significados universales a un color: el contraste y la emoción son lo que interesa en la lectura.",
+      "question": "¿Qué color predominaba y cuándo cambió?"
+    },
+    {
+      "id": "tree-growth",
+      "source": "tree",
+      "title": "El crecimiento en un lugar concreto",
+      "tags": [
+        "arbol",
+        "bosque",
+        "cosecha"
+      ],
+      "meaning": "La ilustración alquímica de un árbol dentro de un recipiente ofrece una analogía de crecimiento en condiciones particulares. La raíz, el estado del árbol y el espacio alrededor cuentan tanto como la imagen.",
+      "question": "¿El árbol estaba vivo, seco, creciendo o te servía de refugio?"
+    },
+    {
+      "id": "shadow-figure",
+      "source": "jung",
+      "title": "Encontrarse con una cualidad",
+      "tags": [
+        "aparicion",
+        "espejo",
+        "identidad",
+        "oscuridad"
+      ],
+      "meaning": "La amplificación simbólica permite considerar una figura desconocida como portadora de una cualidad que atrae o incomoda. No hace falta suponer recuerdos reprimidos o hechos no recordados.",
+      "question": "¿En qué se parecía o diferenciaba de ti esa figura?"
+    },
+    {
+      "id": "relationship",
+      "source": "domhoff",
+      "title": "El tejido de la vida diaria",
+      "tags": [
+        "familia",
+        "hogar",
+        "trabajo",
+        "busqueda"
+      ],
+      "meaning": "Las relaciones y preocupaciones vividas pueden ofrecer un contexto complementario a la lectura espiritual. Reconocer un paralelismo no demuestra que esa situación sea la causa del sueño.",
+      "question": "¿Hay una situación cotidiana que tenga una tensión parecida?"
+    },
+    {
+      "id": "everyday-dream",
+      "source": "egypt",
+      "title": "Lo cotidiano convertido en imagen",
+      "tags": [
+        "hogar",
+        "agua",
+        "cosecha"
+      ],
+      "meaning": "El repertorio egipcio documenta una antigua forma de considerar significativo un gesto cotidiano dentro del sueño. En una lectura actual, lo que vuelve singular esa escena es su relación con el resto del relato y con tu vivencia, no su clasificación antigua como augurio.",
+      "question": "¿Era una escena cotidiana o había en ella algo fuera de lo habitual?"
+    },
+    {
+      "id": "vision-ambiguity",
+      "source": "egypt",
+      "title": "La mirada ritual ante una escena",
+      "tags": [
+        "vision",
+        "santuario",
+        "aparicion"
+      ],
+      "meaning": "El manuscrito egipcio testimonia el interés religioso por el sentido del sueño. Puede inspirar el cuidado con el que observamos una imagen extraordinaria, sin convertir su contenido en un anuncio de acontecimientos.",
+      "question": "¿Qué detalle hizo que esa visión te pareciera especial?"
+    },
+    {
+      "id": "artemidorus-context",
+      "source": "artemidorus",
+      "title": "La emoción cambia la imagen",
+      "tags": [
+        "amenaza",
+        "busqueda",
+        "familia"
+      ],
+      "meaning": "En la antigua oniromancia de Artemidoro, las experiencias y deseos de quien sueña forman parte del examen. Una figura de temor y una figura de deseo pueden adoptar una forma similar; hay que volver al contexto real del soñador.",
+      "question": "¿Lo que sentías guarda relación con algo que deseabas, esperabas o temías?"
+    },
+    {
+      "id": "artemidorus-uncertain",
+      "source": "artemidorus",
+      "title": "No todas las imágenes tienen el mismo peso",
+      "tags": [
+        "duda",
+        "lucidez",
+        "vision"
+      ],
+      "meaning": "Artemidoro distingue tipos de sueños en su tradición. Podemos hacer una distinción menos categórica: qué parte se recuerda con intensidad, cuál se ha olvidado y qué asociación surgió al despertar, sin afirmar una categoría profética.",
+      "question": "¿Hay una escena que recuerdas con más intensidad o claridad que las demás?"
+    },
+    {
+      "id": "moon-path",
+      "source": "waite",
+      "title": "Camino bajo una luz indirecta",
+      "tags": [
+        "celeste",
+        "oscuridad",
+        "transito"
+      ],
+      "meaning": "La iconografía de La Luna de Waite y Smith ofrece una analogía esotérica del camino iluminado de forma parcial. Si en el sueño la luz de la luna guía la marcha, puede abrir una reflexión sobre avanzar con incertidumbre e intuición; no indica un resultado futuro.",
+      "question": "¿La luna te acompañaba, te iluminaba el camino o te hacía sentir desorientado?"
+    },
+    {
+      "id": "moon-creatures",
+      "source": "waite",
+      "title": "Temores y luz reflejada",
+      "tags": [
+        "celeste",
+        "amenaza",
+        "ave"
+      ],
+      "meaning": "La imagen de animales en el paisaje lunar permite explorar tensión e instinto en un recorrido. Como lectura contemporánea, no convierte a la criatura ni al cielo del relato en presagios.",
+      "question": "¿Qué hacía la criatura cuando tú la mirabas?"
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 /* DreamOS SW v2.4.0 — app-shell precache + NetworkFirst navigations con fallback offline. */
-const VERSION = "dreamos-v3.1.2";
-const SHELL = ["./", "./index.html", "./offline.html", "./cuaderno.html", "./css/consultation.css", "./css/consultation.css?v=3.1.2", "./js/consultation.js", "./js/consultation-ui.js", "./js/consultation-ui.js?v=3.1.2", "./js/background-music.js", "./js/background-music.js?v=3.1.2", "./manifest.webmanifest",
+const VERSION = "dreamos-v4.0.0";
+const SHELL = ["./", "./index.html", "./offline.html", "./cuaderno.html", "./css/consultation.css", "./css/consultation.css?v=4.0.0", "./js/consultation.js", "./js/consultation-ui.js", "./js/oneiric.js?v=4.0.0", "./js/oneiric-ui.js?v=4.0.0", "./js/dreamscape.js?v=4.0.0", "./data/mystic_corpus.json", "./js/background-music.js", "./js/background-music.js?v=4.0.0", "./manifest.webmanifest",
   "./css/tokens.css", "./css/app.css", "./js/db.js", "./js/knowledge.js",
   "./js/interpret.js", "./js/stars.js", "./js/fx.js", "./js/app.js",
   "./data/knowledge_base.json", "./data/synonyms.json",
