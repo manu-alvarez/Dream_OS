@@ -1,13 +1,13 @@
 {
-  "name": "Dream_OS · Laboratorio onírico",
+  "name": "Dream OS · Atrapa la noche",
   "short_name": "Dream OS",
   "description": "Relata y explora tus sueños con investigación y lecturas simbólicas.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
-  "background_color": "#141b1c",
-  "theme_color": "#141b1c",
+  "background_color": "#090614",
+  "theme_color": "#090614",
   "lang": "es",
   "categories": [
     "lifestyle",
