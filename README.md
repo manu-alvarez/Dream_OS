@@ -42,3 +42,7 @@ Local-first, sin backend ni IA remota obligatoria. Exportación e importación J
 ## Dream_OS 4.0
 
 [Corpus espiritual y proceso de ingesta](docs/MYSTIC_CORPUS.md). 19 fuentes y 37 fichas de analogía documentadas además del repertorio original. Consulta local narrativa y ampliación con IA opcional.
+
+### IA personal de DeepSeek (4.0.3)
+
+Opcional para el propietario: vincula el navegador en [IA personal](https://manuelalvarez.dev/MSB/apps/personal-ai/), elige DeepSeek V4.1 Flash 1214 en Entrelíneas y marca el consentimiento de IA. La sesión se verifica sin inferencia y nunca contiene la clave del proveedor. El relato solo se envía al modelo elegido con consentimiento. Si la IA personal falla, se conserva la lectura local y no se cambia a otra nube. La ruta habitual pública y las funciones locales siguen disponibles. No se publica ninguna credencial.
