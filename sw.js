@@ -1,6 +1,6 @@
 /* DreamOS SW v2.4.0 — app-shell precache + NetworkFirst navigations con fallback offline. */
-const VERSION = "dreamos-v3.1.1";
-const SHELL = ["./", "./index.html", "./offline.html", "./cuaderno.html", "./css/consultation.css", "./css/consultation.css?v=3.1.1", "./js/consultation.js", "./js/consultation-ui.js", "./js/consultation-ui.js?v=3.1.1", "./manifest.webmanifest",
+const VERSION = "dreamos-v3.1.2";
+const SHELL = ["./", "./index.html", "./offline.html", "./cuaderno.html", "./css/consultation.css", "./css/consultation.css?v=3.1.2", "./js/consultation.js", "./js/consultation-ui.js", "./js/consultation-ui.js?v=3.1.2", "./js/background-music.js", "./js/background-music.js?v=3.1.2", "./manifest.webmanifest",
   "./css/tokens.css", "./css/app.css", "./js/db.js", "./js/knowledge.js",
   "./js/interpret.js", "./js/stars.js", "./js/fx.js", "./js/app.js",
   "./data/knowledge_base.json", "./data/synonyms.json",
@@ -18,6 +18,8 @@ self.addEventListener("activate", (e) => {
 self.addEventListener("fetch", (e) => {
   const { request } = e;
   if (request.method !== "GET" || !request.url.startsWith(self.location.origin)) return;
+  // Leave native streaming (including partial Range responses) to the browser.
+  if (request.destination === "audio" || new URL(request.url).pathname.endsWith("/assets/music.mp3")) return;
   if (request.mode === "navigate") {
     e.respondWith(fetch(request).then((r) => {
       const c = r.clone(); caches.open(VERSION).then((cache) => cache.put(request, c)); return r;
