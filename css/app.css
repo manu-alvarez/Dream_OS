@@ -2027,3 +2027,22 @@ html[data-theme="light"] .search-empty-state p {
     scroll-behavior: auto !important;
   }
 }
+
+/* 4.0.2: mismo espectro luminoso en el Noctario, solo en tema oscuro. */
+:root[data-theme="dark"] body {
+  background-image:radial-gradient(ellipse 75% 55% at 82% 18%,#7024b34d,transparent 62%),
+    radial-gradient(ellipse 65% 55% at 18% 72%,#2543ad3d,transparent 65%),
+    linear-gradient(180deg,#0503114d,#050311bf 75%,#050311),url("../assets/cosmos.jpg");
+}
+:root[data-theme="dark"] header.top { background:#08051aea;border-bottom-color:#b251ed70; }
+:root[data-theme="dark"] .dream,
+:root[data-theme="dark"] .card,
+:root[data-theme="dark"] .panel,
+:root[data-theme="dark"] .entry {
+  background:linear-gradient(145deg,#23113df2,#100b24f5);
+  border-color:#b667ed75;box-shadow:0 16px 36px #02010bba,0 0 13px #a948ea26;
+}
+:root[data-theme="dark"] .nav-item:not(.active) { border-color:#a966e16b;background:#130b2e; }
+:root[data-theme="dark"] .nav-item.active { border-color:#ff7bea;box-shadow:0 0 18px #ef42cc88,0 0 28px #884aff69; }
+:root[data-theme="dark"] .btn-hero-primary { background:linear-gradient(105deg,#5022b6,#8424c4 48%,#a01583);border-color:#ff9bfb; }
+:root[data-theme="dark"] .title-lower { color:#ffe19b;text-shadow:0 0 24px #fc86e184; }

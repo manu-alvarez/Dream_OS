@@ -3,8 +3,8 @@
   color-scheme: dark;
   
   /* Paleta Espacial Profunda */
-  --space-void: #06040d;
-  --space-bg: #090614;
+  --space-void: #050311;
+  --space-bg: #08051a;
   --space-dark: #0f0a20;
   --space-surface: rgba(20, 15, 38, 0.48);
   --space-surface-hover: rgba(36, 26, 68, 0.65);
@@ -14,18 +14,18 @@
   --glass-bg: rgba(20, 15, 38, 0.45);
   --glass-bg-subtle: rgba(255, 255, 255, 0.04);
   --glass-bg-pill: rgba(255, 255, 255, 0.08);
-  --glass-border: rgba(255, 255, 255, 0.12);
+  --glass-border: rgba(195, 103, 255, 0.43);
   --glass-border-hover: rgba(255, 255, 255, 0.24);
   --glass-border-glow: rgba(217, 70, 239, 0.45);
   --glass-blur: blur(20px) saturate(180%);
   
   /* Neones y Resplandores */
-  --neon-magenta: #d946ef;
-  --neon-pink: #ff4ecd;
-  --neon-purple: #a855f7;
-  --neon-violet: #8b5cf6;
-  --neon-cyan: #38bdf8;
-  --gold: #f4d068;
+  --neon-magenta: #f184ff;
+  --neon-pink: #ff69ee;
+  --neon-purple: #b77dff;
+  --neon-violet: #9b63ff;
+  --neon-cyan: #74f4ff;
+  --gold: #ffe19b;
   --gold-warm: #fde68a;
   --gold-glow: rgba(244, 208, 104, 0.45);
   --magenta-glow: rgba(217, 70, 239, 0.5);
@@ -33,9 +33,9 @@
   /* Textos */
   --text: #ffffff;
   --text-cream: #faf7f2;
-  --text-muted: #a69ebd;
-  --text-dim: #797191;
-  --accent: #d946ef;
+  --text-muted: #d0c3e6;
+  --text-dim: #afa1cb;
+  --accent: #f184ff;
   --accent-ink: #ffffff;
   
   /* Tipografía */
@@ -58,6 +58,9 @@
 
 :root[data-theme="light"] {
   color-scheme: light;
+  --neon-magenta: #d946ef; --neon-pink: #ff4ecd;
+  --neon-purple: #a855f7; --neon-violet: #8b5cf6;
+  --neon-cyan: #38bdf8; --gold: #f4d068; --accent: #d946ef;
   --space-void: #f3f0fa;
   --space-bg: #f8f6fc;
   --space-surface: rgba(255, 255, 255, 0.68);
