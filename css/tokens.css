@@ -2,42 +2,42 @@
 :root {
   color-scheme: dark;
   
-  /* Paleta Espacial Profunda */
-  --space-void: #050311;
-  --space-bg: #08051a;
-  --space-dark: #0f0a20;
-  --space-surface: rgba(20, 15, 38, 0.48);
-  --space-surface-hover: rgba(36, 26, 68, 0.65);
-  --space-surface-active: rgba(52, 36, 96, 0.8);
-  
-  /* Glassmorphism */
-  --glass-bg: rgba(20, 15, 38, 0.45);
-  --glass-bg-subtle: rgba(255, 255, 255, 0.04);
-  --glass-bg-pill: rgba(255, 255, 255, 0.08);
-  --glass-border: rgba(195, 103, 255, 0.43);
-  --glass-border-hover: rgba(255, 255, 255, 0.24);
-  --glass-border-glow: rgba(217, 70, 239, 0.45);
+  /* Noche índigo: el violeta y el orquídea son las luces dominantes;
+     turquesa para interacción y oro lunar para símbolos y mensajes. */
+  --space-void: #050719;
+  --space-bg: #090c23;
+  --space-dark: #0c1029;
+  --space-surface: rgba(15, 20, 49, .88);
+  --space-surface-hover: rgba(30, 25, 68, .94);
+  --space-surface-active: rgba(53, 26, 107, .96);
+  --glass-bg: rgba(15, 20, 49, .88);
+  --glass-bg-subtle: rgba(238, 231, 255, .055);
+  --glass-bg-pill: rgba(211, 190, 255, .09);
+  --glass-border: rgba(163, 128, 255, .56);
+  --glass-border-hover: rgba(222, 169, 255, .78);
+  --glass-border-glow: rgba(201, 70, 255, .58);
   --glass-blur: blur(20px) saturate(180%);
-  
-  /* Neones y Resplandores */
-  --neon-magenta: #f184ff;
-  --neon-pink: #ff69ee;
-  --neon-purple: #b77dff;
-  --neon-violet: #9b63ff;
-  --neon-cyan: #74f4ff;
-  --gold: #ffe19b;
-  --gold-warm: #fde68a;
-  --gold-glow: rgba(244, 208, 104, 0.45);
-  --magenta-glow: rgba(217, 70, 239, 0.5);
-  
-  /* Textos */
-  --text: #ffffff;
-  --text-cream: #faf7f2;
-  --text-muted: #d0c3e6;
-  --text-dim: #afa1cb;
-  --accent: #f184ff;
+  --neon-magenta: #ed64ff;
+  --neon-pink: #fb83e8;
+  --neon-purple: #bf9aff;
+  --neon-violet: #9c68ff;
+  --neon-cyan: #66f7ee;
+  --gold: #ffe0a6;
+  --gold-warm: #ffd58a;
+  --gold-glow: rgba(255, 201, 119, .55);
+  --magenta-glow: rgba(201, 70, 255, .60);
+  --dream-primary: linear-gradient(108deg,#3920a3 0%,#6819bd 54%,#981a8c 100%);
+  --dream-surface: linear-gradient(145deg,#191a43f7 0%,#0c1029fa 48%,#171235fa 100%);
+  --dream-input: #090c22;
+  --dream-edge: #a68aff;
+  --dream-glow: 0 0 9px #ce69ffb0,0 0 28px #8c40f15c,inset 0 1px 0 #f6d5ff9c;
+  --text: #fcfaff;
+  --text-cream: #fff5e3;
+  --text-muted: #d7d1ef;
+  --text-dim: #b0acd6;
+  --accent: #ed64ff;
   --accent-ink: #ffffff;
-  
+
   /* Tipografía */
   --font-display: "Fraunces", "Cinzel", Georgia, serif;
   --font-ui: "Manrope", system-ui, -apple-system, sans-serif;
@@ -48,7 +48,7 @@
   --radius-panel: 24px;
   --radius-sm: 14px;
   --shadow-glass: 0 16px 40px rgba(0, 0, 0, 0.6), 0 0 1px rgba(255, 255, 255, 0.15) inset;
-  --shadow-neon: 0 0 26px rgba(217, 70, 239, 0.55), 0 0 60px rgba(217, 70, 239, 0.25);
+  --shadow-neon: 0 0 18px rgba(201, 70, 255, .65), 0 0 42px rgba(116, 62, 255, .30);
   
   /* Animaciones */
   --ease-spring: cubic-bezier(.34, 1.4, .64, 1);
