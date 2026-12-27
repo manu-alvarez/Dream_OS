@@ -1473,6 +1473,9 @@ main {
   .hero-actions .btn {
     width: 100%;
     justify-content: center;
+  }
+}
+
 /* ==========================================================================
    Panel de Interpretación Onírica (.interp)
    ========================================================================== */
@@ -2046,3 +2049,29 @@ html[data-theme="light"] .search-empty-state p {
 :root[data-theme="dark"] .title-lower { color:var(--gold);text-shadow:0 0 20px #ffd18b73; }
 :root[data-theme="dark"] :focus-visible { outline-color:var(--neon-cyan); }
 :root[data-theme="dark"] .quick-chip.active { border-color:var(--neon-magenta);background:#46227a;box-shadow:0 0 11px #d168ff80;color:#fff; }
+
+/* 4.0.5 — misma noche profunda, sin modificar el tema claro del Noctario. */
+:root[data-theme="dark"] body {
+  background-image:
+    radial-gradient(ellipse 75% 55% at 82% 18%,#702aff27,transparent 62%),
+    radial-gradient(ellipse 65% 55% at 18% 72%,#2451c425,transparent 65%),
+    linear-gradient(180deg,#020208a6,#020208e6 76%,#020208),
+    url("../assets/cosmos.jpg");
+}
+:root[data-theme="dark"] .cosmic-atmosphere { opacity:.5; }
+:root[data-theme="dark"] header.top { background:#05050dee;border-bottom-color:#9c68ff91;box-shadow:0 2px 18px #922cff38; }
+:root[data-theme="dark"] .dream,
+:root[data-theme="dark"] .card,
+:root[data-theme="dark"] .panel,
+:root[data-theme="dark"] .entry {
+  border-color:transparent;
+  background:var(--dream-surface) padding-box,var(--orbit-static) border-box;
+  box-shadow:0 12px 35px #0009,0 0 12px #9d54f74a;
+}
+:root[data-theme="dark"] .btn-hero-primary {
+  border:1.5px solid transparent; border-radius:999px;
+  background:var(--dream-primary) padding-box,var(--orbit-static) border-box;
+  background:var(--dream-primary) padding-box,var(--orbit-trail) border-box;
+  box-shadow:0 0 10px #d263ff99,0 0 26px #922ce85d;
+  animation:dream-neon-orbit 9s linear infinite;
+}

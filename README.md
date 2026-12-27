@@ -50,3 +50,7 @@ Opcional para el propietario: vincula el navegador en [IA personal](https://manu
 ### Eclipse eléctrico (4.0.4)
 
 Paleta nocturna compartida: índigo profundo, violeta y orquídea de alto neón, aguamarina para acciones y focos, oro lunar para símbolos y mensajes. Controles, efectos originales, lectura, música y Noctario se conservan; el tema claro del cuaderno no cambia.
+
+### Nocturno de neón (4.0.5)
+
+Negro casi absoluto en el fondo, atmósfera cósmica más contenida y un halo multicolor que recorre los bordes redondeados de la consulta y las acciones principales. Los paneles permanecen opacos y legibles; el Noctario conserva su tema claro y adopta la misma noche profunda cuando está en tema oscuro. La opción de pausar efectos y la preferencia de movimiento reducido mantienen la luz estática. Se conservan el contenido, la música, las lecturas y los modos de IA.
