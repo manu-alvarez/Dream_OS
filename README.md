@@ -1,6 +1,6 @@
 # Dream_OS · Laboratorio onírico
 
-Nueva consulta contextual en [GitHub Pages](https://manu-alvarez.github.io/Dream_OS/app/). Experiencia pública local-first: relato, preguntas, lecturas simbólicas, búsquedas reales de referencias en Wikimedia y Crossref (solo términos del catálogo), IA compatible opcional con consentimiento y cuaderno IndexedDB histórico. No se diagnostica ni se predice.
+Nueva consulta contextual en [GitHub Pages](https://manuelalvarez.dev/Dream_OS/). Experiencia pública local-first: relato, preguntas, lecturas simbólicas, búsquedas reales de referencias en Wikimedia y Crossref (solo términos del catálogo), IA compatible opcional con consentimiento y cuaderno IndexedDB histórico. No se diagnostica ni se predice.
 
 # Dream_OS — Laboratorio personal de exploración onírica
 

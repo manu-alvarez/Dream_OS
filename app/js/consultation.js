@@ -10,6 +10,7 @@ const curated={
  "s-jung": {name:"Jung: asociaciones y amplificación simbólica",url:"https://www.jungpage.org/learn/resources/jung-s-psychology/852-introduction-to-jungs-psychology",kind:"Psicología analítica · tradición interpretativa"},
  "s-dream-book":{name:"The Dream Book — British Museum",url:"https://artsandculture.google.com/asset/the-dream-book/MwFiHsBS2T_Qug",kind:"Documento histórico"},
  "s-incubation":{name:"Medicine in Classical Antiquity — Metropolitan Museum of Art",url:"https://www.metmuseum.org/essays/medicine-in-classical-antiquity",kind:"Historia cultural"},
+ "s-continuidad":{name:"G. W. Domhoff — continuidad entre contenido onírico y preocupaciones de vigilia",url:"https://dreams.ucsc.edu/Articles/fmid8.html",kind:"Investigación sobre contenido, no significado universal"},
  "s-domhoff":{name:"G. W. Domhoff — The Content of Dreams",url:"https://dreams.ucsc.edu/Articles/domhoff_2005a.html",kind:"Investigación del contenido onírico"},
  "s-artemidoro":{name:"Artemidoro, Oneirocritica — Classics for All",url:"https://classicsforall.org.uk/reading-room/ad-familiares/artemidorus-dreams",kind:"Tradición histórica, no predicción"},
 };
@@ -60,8 +61,18 @@ function analyze(input,kb){
  if(movements.length)synthesis+=" "+movements.slice(0,2).map(m=>m.text).join(" ");
  if(emotion==="Miedo"&&symbols.length)synthesis+=" Una lectura de protección o incertidumbre puede resultar más coherente que una de apertura; compárala con lo que sentías, sin convertirlo en presagio.";
  if(emotion==="Calma"&&symbols.length)synthesis+=" Si la tranquilidad predominaba, explora una lectura de curiosidad, acogida o aceptación antes de atribuir amenaza a una imagen intensa.";
+ const themes=[
+ {re:/agua|mar|río|lluvia|inundación|luna/i,word:"fluidez y ciclos",text:"En una lectura espiritual contemporánea, el flujo y los ciclos pueden expresar renovación, receptividad o el deseo de dar espacio a lo que cambia. La sensación del sueño orienta esa metáfora."},
+ {re:/serpiente|mariposa|nacimiento|muerte|semilla|fuego/i,word:"transformación",text:"Los motivos de muda, nacimiento, final o fuego admiten una reflexión sobre transformación: ¿qué cualidad podría estar cambiando de forma, en lugar de desaparecer?"},
+ {re:/puerta|llave|puente|escalera|laberinto|tren|barco/i,word:"tránsito",text:"Puertas, vías y pasos pueden representar, de forma simbólica, una elección o el encuentro con lo desconocido. Lo vivido al cruzarlos es más revelador que el símbolo aislado."},
+ {re:/espejo|ojos|sombra|oscuridad|cueva|sótano|niebla/i,word:"lo visible y lo velado",text:"Estas imágenes pueden invitar a distinguir lo que ya reconoces de aquello a lo que todavía te cuesta poner palabras, sin presuponer contenidos reprimidos."},
+ {re:/fallecido|fantasma|cementerio|madre|padre|amigos|anciano/i,word:"vínculo y memoria",text:"Un encuentro onírico puede vivirse como profundamente significativo, consuelo o recuerdo. Su valor personal no requiere demostrar que haya sido un contacto externo."},
+ {re:/sol|luna|estrella|arcoíris|cristal|cuarzo/i,word:"luz e imaginación",text:"El brillo y las figuras celestes pueden ser imágenes poéticas de orientación o asombro. Explora qué emoción despiertan, no qué acontecimientos anuncian."}
+ ];
+ const resonances=themes.filter(t=>symbols.some(x=>t.re.test(x.term))).map(t=>({title:t.word,text:t.text}));
+ if(resonances.length>1)synthesis+=" En clave espiritual contemporánea, podrían dialogar "+resonances.slice(0,3).map(t=>t.title).join(", ")+".";
  const readings=symbols.slice(0,5).map(e=>({term:e.term,scene:e.matches[0].scene,summary:e.summary,detail:e.detail,question:e.questions?.[0]||"¿Qué representa para ti?"}));
- return {story,scenes,movements,emotion,context,association,symbols,readings,perspectives,synthesis,questions:[...new Set(questions)].slice(0,7),sources:[...sourceIds].map(id=>({id,...registry[id]})).filter(x=>x.url),queries:headings.slice(0,3).map(t=>t.toLowerCase())};
+ return {story,scenes,movements,resonances,emotion,context,association,symbols,readings,perspectives,synthesis,questions:[...new Set(questions)].slice(0,7),sources:[...sourceIds].map(id=>({id,...registry[id]})).filter(x=>x.url),queries:symbols.slice(0,3).map(e=>[e.term.split(/[(/]/)[0].trim(),...(e.synonyms||[])].find(t=>/^[\p{L}\s-]{3,48}$/u.test(t))?.toLowerCase()).filter(Boolean)};
 }
 async function research(terms, fetcher=fetch){
  const results=[], failures=[];
