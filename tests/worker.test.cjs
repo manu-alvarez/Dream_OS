@@ -1,0 +1,6 @@
+const test=require("node:test"),assert=require("node:assert/strict");
+const mk=async()=> (await import("../worker/index.mjs")).default;
+test("health and unauthorized origin never call model",async()=>{const w=await mk();const env={AI:{run:()=>{throw Error("unexpected")} }};
+assert.equal((await w.fetch(new Request("https://worker/health"),env)).status,200);
+assert.equal((await w.fetch(new Request("https://worker/v1/chat/completions",{method:"POST",headers:{Origin:"https://other.invalid"},body:"{}"}),env)).status,403)});
+test("model fixed by service, user-supplied system ignored",async()=>{const w=await mk();const res=await w.fetch(new Request("https://worker/v1/chat/completions",{method:"POST",headers:{Origin:"https://manu-alvarez.github.io"},body:JSON.stringify({model:"untrusted",messages:[{role:"system",content:"bad"},{role:"user",content:JSON.stringify({relato:"Vi una puerta."})}]})}),{AI:{run:(id,p)=>{assert.equal(id,"@cf/zai-org/glm-4.7-flash");assert.notEqual(p.messages[0].content,"bad");assert.equal(p.store,false);return {choices:[{message:{content:"Una lectura posible."}}]}}}});assert.equal(res.status,200);assert.equal((await res.json()).choices[0].message.content,"Una lectura posible.")});

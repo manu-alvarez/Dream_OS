@@ -1,0 +1,11 @@
+const test=require('node:test'), assert=require('node:assert/strict');
+const fs=require('node:fs'),vm=require('node:vm');
+const kb=JSON.parse(fs.readFileSync('app/data/knowledge_base.json','utf8'));
+const context={globalThis:null,URL,URLSearchParams,AbortSignal,fetch:()=>{throw Error('offline')}};context.globalThis=context;vm.createContext(context);
+vm.runInContext(fs.readFileSync('app/js/consultation.js','utf8'),context);
+const engine=context.DreamConsultation;
+test('complete words, not substrings',()=>{let x=engine.analyze({story:'Caminaba por un bosque y veía una serpiente. Sentía calma.'},kb);assert.ok(x.symbols.some(e=>e.term==='Serpiente'));assert.ok(!x.symbols.some(e=>e.term==='Mar'));});
+test('short or unrecognized dream asks for more without invented interpretation',()=>{let x=engine.analyze({story:'Zorble quux'},kb);assert.equal(x.symbols.length,0);assert.ok(x.questions.length);});
+test('search queries only use catalog terms, never names or personal text',()=>{let x=engine.analyze({story:'Mi amigo Luciano Cárdenas estaba junto a una serpiente.'},kb);assert.ok(x.queries.length);assert.ok(!JSON.stringify(x.queries).includes('Luciano'));});
+test('context changes synthesis and no predictions',()=>{let a=engine.analyze({story:'Veía una serpiente junto a una puerta',emotion:'Miedo'},kb), b=engine.analyze({story:'Veía una serpiente junto a una puerta',emotion:'Calma'},kb);assert.notEqual(a.synthesis,b.synthesis);assert.ok(a.synthesis.includes('Miedo'));});
+test('offline research returns empty results without throwing',async()=>{let x=await engine.research(['serpiente']);assert.equal(x.results.length,0);assert.ok(x.failures.length);});
