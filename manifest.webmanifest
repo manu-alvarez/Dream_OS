@@ -1,13 +1,13 @@
 {
-  "name": "Dream OS — Explora tus Sueños",
+  "name": "Dream_OS · Laboratorio onírico",
   "short_name": "Dream OS",
-  "description": "Diario de sueños local-first: registra, explora símbolos y compara lecturas. Privado y offline.",
+  "description": "Relata y explora tus sueños con investigación y lecturas simbólicas.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
-  "background_color": "#06040d",
-  "theme_color": "#06040d",
+  "background_color": "#141b1c",
+  "theme_color": "#141b1c",
   "lang": "es",
   "categories": [
     "lifestyle",
