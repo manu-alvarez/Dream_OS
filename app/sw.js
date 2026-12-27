@@ -1,5 +1,5 @@
 /* DreamOS SW v2.4.0 — app-shell precache + NetworkFirst navigations con fallback offline. */
-const VERSION = "dreamos-v3.0.1";
+const VERSION = "dreamos-v3.0.2";
 const SHELL = ["./", "./index.html", "./offline.html", "./cuaderno.html", "./css/consultation.css", "./js/consultation.js", "./js/consultation-ui.js", "./manifest.webmanifest",
   "./css/tokens.css", "./css/app.css", "./js/db.js", "./js/knowledge.js",
   "./js/interpret.js", "./js/stars.js", "./js/fx.js", "./js/app.js",
