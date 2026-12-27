@@ -112,3 +112,66 @@ footer,footer .advanced summary,footer>small { color:var(--text-dim); }
 
 /* The glow is bounded to the orbit, without hard cutoffs at its edges. */
 @media(min-width:681px){.hero-image{mask-image:radial-gradient(ellipse at 51% 50%,#000 38%,#000c 54%,transparent 78%);-webkit-mask-image:radial-gradient(ellipse at 51% 50%,#000 38%,#000c 54%,transparent 78%)}}
+
+/* 4.0.5 — fondo nocturno, halo circular sobre los límites de la consulta. */
+body { background:#020208; }
+.sky {
+  background:
+    linear-gradient(180deg,#020208a6 0%,#020208d9 38%,#020208f5 76%,#020208 100%),
+    radial-gradient(ellipse at 87% 14%,#922eff57,transparent 41%),
+    radial-gradient(ellipse at 4% 29%,#1643d645,transparent 50%),
+    url('../assets/cosmos.jpg') center top/cover no-repeat;
+  filter:saturate(1.22) contrast(1.15);
+}
+.top { background:#05050dee; border-bottom-color:#9c68ff91; box-shadow:0 2px 18px #922cff38; }
+.brand-accent { text-shadow:0 0 8px #f277ff,0 0 19px #bc3dff; }
+.hero-copy h1 { text-shadow:0 2px 6px #020208,0 0 19px #ae72ff6b; }
+.hero-copy p { text-shadow:0 2px 7px #020208; }
+
+.glimmer { background:radial-gradient(ellipse,#d73cff66 0%,#7f29ff55 35%,#275eff29 52%,transparent 73%); }
+.astrolabe::after {
+  inset:5.5%; border:1.5px solid transparent;
+  background:linear-gradient(transparent,transparent) padding-box,var(--orbit-static) border-box;
+  background:var(--orbit-trail) border-box;
+  /* Un solo anillo, sin cubrir la ilustración original. */
+  -webkit-mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);
+  -webkit-mask-composite:xor;
+  mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);
+  mask-composite:exclude;
+  padding:1.5px; box-shadow:none; opacity:1;
+  animation:dream-neon-orbit 13s linear infinite;
+}
+.consult {
+  border:2px solid transparent;
+  border-radius:26px;
+  background:var(--dream-surface) padding-box,var(--orbit-static) border-box;
+  background:var(--dream-surface) padding-box,var(--orbit-trail) border-box;
+  box-shadow:var(--orbit-shadow);
+  animation:dream-neon-orbit 16s linear infinite;
+}
+.result.consult { animation:appear .5s ease-out,dream-neon-orbit 19s linear infinite; }
+.text-wrap { border-color:#9a73e9ac; box-shadow:inset 0 0 18px #a24eff10; }
+.text-wrap:focus-within { border-color:var(--neon-cyan); box-shadow:0 0 0 2px #66f7ee39,0 0 18px #32ead950; }
+.primary {
+  border:1.5px solid transparent; border-radius:999px;
+  background:var(--dream-primary) padding-box,var(--orbit-static) border-box;
+  background:var(--dream-primary) padding-box,var(--orbit-trail) border-box;
+  box-shadow:0 0 10px #d263ff99,0 0 26px #922ce85d,inset 0 1px 0 #f6d5ff72;
+  animation:dream-neon-orbit 9s linear infinite;
+}
+.primary:focus-visible { outline-offset:4px; }
+.message-card {
+  background:linear-gradient(140deg,#17132b,#0b0b17 72%,#0c202a);
+  border-color:#a983f3bd;
+  box-shadow:0 0 16px #ab5bff39;
+}
+.message-card:before { background:#100c20; }
+.secondary { background:#0b0b1c; }
+.chip { background:#15102b; }
+@media(max-width:680px) {
+  .consult { border-radius:21px; box-shadow:0 12px 38px #000c,0 0 12px #9d54f794,0 0 24px #6f38d848; }
+  .hero-image { right:-15%;width:73%;mask-image:radial-gradient(ellipse at 63% 50%,#000 38%,#000c 51%,transparent 83%);-webkit-mask-image:radial-gradient(ellipse at 63% 50%,#000 38%,#000c 51%,transparent 83%); }
+  .hero-copy::before { background:radial-gradient(ellipse at 10% 47%,#020208ed 0%,#020208b0 35%,#02020843 58%,transparent 79%); }
+}
+/* Tanto el control de efectos como la preferencia del dispositivo
+   ya cancelan las animaciones; mantienen el anillo estático y legible. */

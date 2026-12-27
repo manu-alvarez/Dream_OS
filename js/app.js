@@ -292,7 +292,7 @@ function getSymbolVisual(e) {
 function applyTheme() {
   const t = theme === "system" ? (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light") : theme;
   document.documentElement.dataset.theme = t;
-  document.querySelector('meta[name="theme-color"]').content = t === "dark" ? "#090c23" : "#f5f5fa";
+  document.querySelector('meta[name="theme-color"]').content = t === "dark" ? "#070711" : "#f5f5fa";
 }
 function online() { $("#offline").classList.toggle("show", !navigator.onLine); }
 let installPrompt = null;

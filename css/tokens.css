@@ -4,13 +4,13 @@
   
   /* Noche índigo: el violeta y el orquídea son las luces dominantes;
      turquesa para interacción y oro lunar para símbolos y mensajes. */
-  --space-void: #050719;
-  --space-bg: #090c23;
-  --space-dark: #0c1029;
-  --space-surface: rgba(15, 20, 49, .88);
-  --space-surface-hover: rgba(30, 25, 68, .94);
+  --space-void: #020208;
+  --space-bg: #070711;
+  --space-dark: #0a0a17;
+  --space-surface: rgba(9, 9, 23, .95);
+  --space-surface-hover: rgba(24, 17, 47, .96);
   --space-surface-active: rgba(53, 26, 107, .96);
-  --glass-bg: rgba(15, 20, 49, .88);
+  --glass-bg: rgba(9, 9, 23, .95);
   --glass-bg-subtle: rgba(238, 231, 255, .055);
   --glass-bg-pill: rgba(211, 190, 255, .09);
   --glass-border: rgba(163, 128, 255, .56);
@@ -27,8 +27,8 @@
   --gold-glow: rgba(255, 201, 119, .55);
   --magenta-glow: rgba(201, 70, 255, .60);
   --dream-primary: linear-gradient(108deg,#3920a3 0%,#6819bd 54%,#981a8c 100%);
-  --dream-surface: linear-gradient(145deg,#191a43f7 0%,#0c1029fa 48%,#171235fa 100%);
-  --dream-input: #090c22;
+  --dream-surface: linear-gradient(145deg,#100d22 0%,#080913 48%,#100c20 100%);
+  --dream-input: #05050e;
   --dream-edge: #a68aff;
   --dream-glow: 0 0 9px #ce69ffb0,0 0 28px #8c40f15c,inset 0 1px 0 #f6d5ff9c;
   --text: #fcfaff;
@@ -73,3 +73,22 @@
   --text-dim: #8b80a6;
   --shadow-glass: 0 16px 36px rgba(45, 30, 80, 0.12);
 }
+
+/* 4.0.5 — Nocturno de neón: una órbita de luz, no un fondo fluorescente.
+   La variable tipada interpola el ángulo sin cubrir el contenido. */
+@property --orbit-angle {
+  syntax: "<angle>";
+  inherits: false;
+  initial-value: 25deg;
+}
+:root {
+  --orbit-static: linear-gradient(135deg,#a95aff 0%,#5936a8 28%,#2edcd7 56%,#f35cff 83%,#a95aff);
+  --orbit-shadow: 0 16px 54px #000b,0 0 12px #9d54f794,0 0 30px #6f38d84f;
+}
+:where(.consult,.primary,.btn-hero-primary), .astrolabe::after {
+  --orbit-trail: conic-gradient(from var(--orbit-angle,25deg),
+    #9862ed 0deg,#633caa 42deg,#4c4295 112deg,#55e5df 155deg,
+    #5985ff 176deg,#7841d8 221deg,#f65aff 287deg,#fff1ff 308deg,
+    #f277fa 326deg,#9862ed 360deg);
+}
+@keyframes dream-neon-orbit { from { --orbit-angle:25deg; } to { --orbit-angle:385deg; } }
