@@ -80,8 +80,8 @@ async function research(terms, fetcher=fetch){
  const request=async(u)=>{const r=await fetcher(u,{signal:AbortSignal.timeout(12000),credentials:"omit",referrerPolicy:"no-referrer"});if(!r.ok)throw Error("HTTP "+r.status);return r.json()};
  const jobs=safe.map(async(term)=>{
   const u=new URL("https://es.wikipedia.org/w/api.php");
-  u.search=new URLSearchParams({action:"query",list:"search",srsearch:term+" simbolismo mitología",srlimit:"3",format:"json",origin:"*"});
-  try{const j=await request(u.href);for(const r of j.query?.search||[]){if(!Number.isInteger(r.pageid))continue;results.push({term,title:clean(r.title),url:"https://es.wikipedia.org/?curid="+r.pageid,kind:"Contexto cultural · enciclopedia",summary:clean(r.snippet).slice(0,350)});}}
+  u.search=new URLSearchParams({action:"query",generator:"search",gsrsearch:term+" simbolismo mitología",gsrlimit:"3",prop:"extracts|info",exintro:"1",explaintext:"1",exchars:"350",inprop:"url",format:"json",origin:"*"});
+  try{const j=await request(u.href);for(const r of Object.values(j.query?.pages||{})){if(!Number.isInteger(r.pageid))continue;results.push({term,title:clean(r.title),url:"https://es.wikipedia.org/?curid="+r.pageid,kind:"Contexto cultural · Wikipedia (CC BY-SA)",summary:clean(r.extract).slice(0,350)});}}
   catch{failures.push("Wikimedia: "+term);}
  });
  const c=new URL("https://api.crossref.org/works");c.search=new URLSearchParams({"query.bibliographic":"dream interpretation symbolism dream content psychology","rows":"4","select":"DOI,title,author,published"});
