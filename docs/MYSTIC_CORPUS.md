@@ -1,0 +1,9 @@
+# Dream_OS · corpus de interpretación onírica
+`app/data/mystic_corpus.json` reúne 19 fuentes de tradición, textos y catálogos, con 37 fichas de aplicación simbólica escritas específicamente para la app. Cada fuente tiene tradición, tipo, URL, localizador, fecha de consulta y resumen propio; cada ficha contiene etiquetas, una analogía y una pregunta. El corpus original de 146 registros permanece intacto. Los textos clásicos se distinguen de testimonios de líneas espirituales y de investigaciones descriptivas; una lectura no confirma una predicción ni una presencia externa. Algunas fuentes históricas contienen creencias que no se convierten en hechos en la app.
+
+La búsqueda online consulta Wikipedia por motivos canónicos, Wikisource para referencias textuales y Open Library para pistas bibliográficas. No envía relato, nombres, respuestas ni asociaciones a buscadores. Los resultados sin texto completo se marcan como pistas, no citas leídas. No se guarda ningún relato remoto; el proveedor de IA recibe el relato solo con elección explícita.
+
+## Ingesta y ampliación
+`python scripts/ingest_mystic.py <PDF/TXT/MD> --title ... --tradition ... --locator ... --rights ... --output <archivo privado nuevo>.json` prepara candidatos por párrafos y páginas, extrae PDFs de texto con pdftotext, deduplica por SHA-256 y registra procedencia. No realiza OCR, no incluye PDFs en Git ni publica el resultado. Revisar cada ficha, redactar una síntesis propia, comprobar permisos y referencias, agregar etiquetas de `oneiric.js`, y pasar el validador antes de publicarla. En una traducción moderna no copiar pasajes extensos; emplear resúmenes propios y enlaces. Los sueños personales nunca forman parte del corpus público.
+
+La siguiente ampliación puede incorporar materiales aportados por Manu después de identificar sus derechos y revisar el contenido. No se presupone que todo PDF privado sea publicable.

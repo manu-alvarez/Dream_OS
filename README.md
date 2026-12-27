@@ -1,6 +1,6 @@
 # Dream_OS · Atrapa la noche
 
-Consulta de una sola pantalla: identidad lunar original, relato, contexto opcional e interpretación en [GitHub Pages](https://manuelalvarez.dev/Dream_OS/). Experiencia pública local-first: relato, preguntas, lecturas simbólicas, búsquedas reales de referencias en Wikimedia y Crossref (solo términos del catálogo), IA compatible opcional con consentimiento (Cloudflare Workers AI, configurada por defecto) y cuaderno IndexedDB histórico. No se diagnostica ni se predice.
+Experiencia de cinco momentos: Al Despertar, Entrelíneas, Tras los Símbolos, El Sentido y Noctario; análisis de escenas, conocimiento mítico y esotérico con fuentes, y diálogo opcional en [GitHub Pages](https://manuelalvarez.dev/Dream_OS/). Experiencia pública local-first: relato, preguntas, lecturas simbólicas, búsquedas reales de referencias en Wikimedia y Crossref (solo términos del catálogo), IA compatible opcional con consentimiento (Cloudflare Workers AI, configurada por defecto) y cuaderno IndexedDB histórico. No se diagnostica ni se predice.
 
 # Dream_OS — Laboratorio personal de exploración onírica
 
@@ -38,3 +38,7 @@ Local-first, sin backend ni IA remota obligatoria. Exportación e importación J
 - [Especificación](docs/01_ESPECIFICACION_FUNCIONAL.md)
 - [Arquitectura](docs/02_ARQUITECTURA_TECNICA.md)
 - [Investigación base](investigacion_avanzada_suenos.md)
+
+## Dream_OS 4.0
+
+[Corpus espiritual y proceso de ingesta](docs/MYSTIC_CORPUS.md). 19 fuentes y 37 fichas de analogía documentadas además del repertorio original. Consulta local narrativa y ampliación con IA opcional.
