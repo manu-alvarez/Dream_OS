@@ -175,3 +175,11 @@ body { background:#020208; }
 }
 /* Tanto el control de efectos como la preferencia del dispositivo
    ya cancelan las animaciones; mantienen el anillo estático y legible. */
+
+/* 4.0.6 — lectura continua; referencias secundarias, no otra pantalla. */
+.reading-narrative { max-width:68ch; position:relative; }
+.reading-narrative p { line-height:1.75; overflow-wrap:anywhere; }
+.source-groups { display:grid; gap:1.25rem; }
+.source-group { min-width:0; }
+.source-group > h3 { font-family:Manrope,sans-serif; font-size:.86rem; font-weight:700; color:var(--gold); margin:.5rem 0 .75rem; }
+.source-card { overflow-wrap:anywhere; }

@@ -1,5 +1,5 @@
 {
-  "version": "1.0.0",
+  "version": "4.0.6",
   "language": "es",
   "sources": [
     {
@@ -297,6 +297,98 @@
         "sombra"
       ],
       "checked": "2026-12-27"
+    },
+    {
+      "id": "hermes-cup",
+      "title": "Corpus Hermeticum IV · La copa o mónada",
+      "tradition": "Hermetismo",
+      "kind": "Texto esotérico clásico",
+      "url": "https://gnosis.org/library/grs-mead/TGH-v2/th209.html",
+      "locator": "G.R.S. Mead, 1906, IV, §§3–6, 11",
+      "summary": "El tratado utiliza una copa y una llamada a participar del conocimiento interior; la imagen de ver con los ojos del corazón pertenece al lenguaje espiritual de la obra, no a una receta de interpretación de sueños.",
+      "terms": [
+        "conocimiento",
+        "agua",
+        "visión",
+        "hermetismo"
+      ],
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "plato-cave",
+      "title": "Platón · República VII",
+      "tradition": "Filosofía griega antigua",
+      "kind": "Texto clásico, alegoría filosófica",
+      "url": "https://atlas.perseus.tufts.edu/library/passage/urn%3Acts%3AgreekLit%3Atlg0059.tlg030.perseus-eng2%3A7.514-7.516/",
+      "locator": "VII, 514a–516c, traducción Paul Shorey",
+      "summary": "La alegoría presenta prisioneros que ven sombras en una caverna y el difícil tránsito hacia la luz. Trata de educación y conocimiento, no de oniromancia; las imágenes son un paralelo reflexivo.",
+      "terms": [
+        "cueva",
+        "sombras",
+        "luz",
+        "ascenso"
+      ],
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "aristotle-dream",
+      "title": "Aristóteles · Sobre los sueños",
+      "tradition": "Filosofía griega antigua",
+      "kind": "Texto clásico, reflexión sobre percepción",
+      "url": "https://classics.mit.edu/Aristotle/dreams.html",
+      "locator": "De insomniis, trad. J. I. Beare, partes 2–3",
+      "summary": "El tratado explora cómo persisten impresiones sensoriales durante el sueño y cómo las emociones influyen en su reconocimiento. También describe momentos en que el soñador reconoce que la escena es un sueño. Marco histórico, no explicación clínica moderna.",
+      "terms": [
+        "lucidez",
+        "emoción",
+        "imagen"
+      ],
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "berakhot-dream",
+      "title": "Talmud babilónico · Berakhot 55b",
+      "tradition": "Tradición rabínica judía",
+      "kind": "Texto de tradición, discusión plural",
+      "url": "https://www.sefaria.org/Berakhot.55b",
+      "locator": "Berakhot 55b, discusión sobre sueños e intérpretes",
+      "summary": "La discusión presenta interpretaciones diversas para un sueño y una relación entre las imágenes soñadas y pensamientos de vigilia. Son perspectivas de una tradición religiosa, no prueba de que una interpretación produzca hechos.",
+      "terms": [
+        "sueños",
+        "interpretación",
+        "discernimiento"
+      ],
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "aristotle-divination",
+      "title": "Aristóteles · Sobre la adivinación por sueños",
+      "tradition": "Filosofía griega antigua",
+      "kind": "Texto clásico, examen de presagios",
+      "url": "https://classics.mit.edu/Aristotle/prophesying.html",
+      "locator": "De divinatione per somnum, trad. J. I. Beare, partes 1–2",
+      "summary": "El autor examina críticamente si un sueño puede corresponder a causas, signos o coincidencias; distingue el hecho de soñar de la validez de una predicción. Se conserva como contrapunto antiguo a las tradiciones de presagios.",
+      "terms": [
+        "discernimiento",
+        "coincidencia",
+        "sueños"
+      ],
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "zhuangzi-master",
+      "title": "Zhuangzi · El gran y venerable maestro",
+      "tradition": "Filosofía taoísta",
+      "kind": "Texto filosófico clásico",
+      "url": "https://ctext.org/zhuangzi/great-and-most-honoured-master",
+      "locator": "Capítulo VI, traducción James Legge",
+      "summary": "El texto presenta cambios de forma, la sucesión del día y la noche y la actitud ante las transformaciones vitales. No es un manual de sueños; sus imágenes permiten explorar la relación con lo mutable.",
+      "terms": [
+        "transformación",
+        "cambio",
+        "identidad"
+      ],
+      "checked": "2026-12-29"
     }
   ],
   "cards": [
@@ -746,6 +838,137 @@
       ],
       "meaning": "La imagen de animales en el paisaje lunar permite explorar tensión e instinto en un recorrido. Como lectura contemporánea, no convierte a la criatura ni al cielo del relato en presagios.",
       "question": "¿Qué hacía la criatura cuando tú la mirabas?"
+    },
+    {
+      "id": "cup-depth",
+      "source": "hermes-cup",
+      "title": "Acoger lo que aún no tiene nombre",
+      "tags": [
+        "agua",
+        "vision",
+        "luz"
+      ],
+      "meaning": "La imagen de agua y claridad puede sugerir una disposición a recibir o comprender algo interior, especialmente si el gesto de acercarse es voluntario. No presupone revelación externa.",
+      "question": "¿La imagen te invitaba a acercarte o a protegerte?"
+    },
+    {
+      "id": "cup-voice",
+      "source": "hermes-cup",
+      "title": "La llamada y la respuesta interior",
+      "tags": [
+        "voz",
+        "vision",
+        "busqueda"
+      ],
+      "meaning": "La voz que parece orientar permite explorar la atención que se concede a una pregunta o deseo, sin identificar su origen fuera del sueño.",
+      "question": "¿Qué cambió en ti al escucharla?"
+    },
+    {
+      "id": "cave-light",
+      "source": "plato-cave",
+      "title": "Ver de otra manera",
+      "tags": [
+        "cueva",
+        "oscuridad",
+        "luz"
+      ],
+      "meaning": "Un cambio de sombras a claridad puede representar una perspectiva que cuesta adquirir. La incomodidad al salir es tan significativa como la luz.",
+      "question": "¿La claridad fue una liberación o te resultó incómoda?"
+    },
+    {
+      "id": "cave-ascent",
+      "source": "plato-cave",
+      "title": "La salida y el esfuerzo",
+      "tags": [
+        "cueva",
+        "ascenso",
+        "transito"
+      ],
+      "meaning": "El ascenso desde un lugar cerrado puede leerse como tensión entre permanecer en lo familiar y descubrir otra perspectiva.",
+      "question": "¿Qué te costaba dejar atrás?"
+    },
+    {
+      "id": "dream-impression",
+      "source": "aristotle-dream",
+      "title": "La imagen vivida y la sensación",
+      "tags": [
+        "aparicion",
+        "identidad",
+        "lucidez"
+      ],
+      "meaning": "Reconocer una aparición como imagen del sueño no disminuye su valor afectivo; permite escuchar qué despierta en ti sin tomarla como presencia comprobada.",
+      "question": "¿Sabías que estabas soñando cuando apareció?"
+    },
+    {
+      "id": "dream-tone",
+      "source": "aristotle-dream",
+      "title": "La emoción modifica la escena",
+      "tags": [
+        "amenaza",
+        "duda"
+      ],
+      "meaning": "La misma figura puede sentirse amenazante o cercana; conviene dar prioridad a la sensación que experimentaste antes de buscar un significado.",
+      "question": "¿La emoción cambió cuando observaste mejor la figura?"
+    },
+    {
+      "id": "many-voices",
+      "source": "berakhot-dream",
+      "title": "Más de una lectura posible",
+      "tags": [
+        "voz",
+        "duda",
+        "busqueda"
+      ],
+      "meaning": "Una interpretación cuidadosa puede mantener abiertas varias posibilidades y elegir la que más dialogue con tu experiencia, sin decretar un sentido único.",
+      "question": "¿Qué interpretación te ayuda a mirar el relato con más claridad?"
+    },
+    {
+      "id": "day-thoughts",
+      "source": "berakhot-dream",
+      "title": "Encuentro con una preocupación",
+      "tags": [
+        "trabajo",
+        "hogar",
+        "familia"
+      ],
+      "meaning": "Las escenas cotidianas permiten preguntar si una relación, tarea o preocupación despierta una resonancia, sin convertir semejanza en destino.",
+      "question": "¿Qué parte de tu vida cotidiana reconoces aquí?"
+    },
+    {
+      "id": "omen-question",
+      "source": "aristotle-divination",
+      "title": "Discernir coincidencia y significado",
+      "tags": [
+        "numeros",
+        "duda",
+        "celeste"
+      ],
+      "meaning": "Las repeticiones pueden sentirse significativas; se puede reflexionar sobre ellas sin tratarlas como predicciones ni instrucciones.",
+      "question": "¿Qué sentido personal tiene esa repetición para ti?"
+    },
+    {
+      "id": "new-form",
+      "source": "zhuangzi-master",
+      "title": "Continuidad bajo otro aspecto",
+      "tags": [
+        "metamorfosis",
+        "identidad",
+        "cambio"
+      ],
+      "meaning": "Una transformación puede invitar a distinguir aquello que cambia de aquello que permanece en tu experiencia, sin imponer que debas cambiar.",
+      "question": "¿Seguías reconociéndote después del cambio?"
+    },
+    {
+      "id": "rhythm",
+      "source": "zhuangzi-master",
+      "title": "Finales y ciclos",
+      "tags": [
+        "muerte",
+        "nacimiento",
+        "cosecha"
+      ],
+      "meaning": "Las imágenes de inicio y final pueden abrir una reflexión sobre ritmos, vínculos y transiciones; no anuncian pérdidas ni acontecimientos futuros.",
+      "question": "¿Qué sensación te deja el paso de una escena a otra?"
     }
   ]
 }
