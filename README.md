@@ -41,7 +41,7 @@ Local-first, sin backend ni IA remota obligatoria. Exportación e importación J
 
 ## Dream_OS 4.0
 
-[Corpus espiritual y proceso de ingesta](docs/MYSTIC_CORPUS.md). 19 fuentes y 37 fichas de analogía documentadas además del repertorio original. Consulta local narrativa y ampliación con IA opcional.
+[Corpus espiritual y proceso de ingesta](docs/MYSTIC_CORPUS.md). 25 fuentes y 48 fichas de analogía documentadas además del repertorio original. Consulta local narrativa y ampliación con IA opcional.
 
 ### IA personal de DeepSeek (4.0.3)
 
@@ -54,3 +54,6 @@ Paleta nocturna compartida: índigo profundo, violeta y orquídea de alto neón,
 ### Nocturno de neón (4.0.5)
 
 Negro casi absoluto en el fondo, atmósfera cósmica más contenida y un halo multicolor que recorre los bordes redondeados de la consulta y las acciones principales. Los paneles permanecen opacos y legibles; el Noctario conserva su tema claro y adopta la misma noche profunda cuando está en tema oscuro. La opción de pausar efectos y la preferencia de movimiento reducido mantienen la luz estática. Se conservan el contenido, la música, las lecturas y los modos de IA.
+
+### Lectura narrativa (4.0.6)
+El resultado local relaciona escenas iniciales y finales, emociones explícitas e inferidas, símbolos y asociaciones personales antes del mensaje y la pregunta de reflexión. El corpus añade seis textos primarios y once analogías propias. Las fuentes permanecen desplegables y separan evidencia documental de pistas bibliográficas; la consulta ampliada recibe ese recorrido como contexto. Diseño, conexión de IA, backend, Noctario, música y dictado se conservan.
